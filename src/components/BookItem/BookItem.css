@@ -1,0 +1,44 @@
+.book-item {
+  list-style: none;
+}
+
+.book-item-button {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 16px;
+  background-color: #ffffff;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  text-align: left;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.book-item-button:hover {
+  border-color: #7c2d12;
+  background-color: #fffbeb;
+}
+
+.book-item-button.selected {
+  border-color: #92400e;
+  background-color: #fef3c7;
+  box-shadow: 0 0 0 2px rgba(146, 64, 14, 0.2);
+}
+
+.book-item-title {
+  font-size: 1rem;
+  color: #1f2937;
+}
+
+.book-item-year {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #92400e;
+  background-color: #fef3c7;
+  padding: 4px 10px;
+  border-radius: 999px;
+  white-space: nowrap;
+}
